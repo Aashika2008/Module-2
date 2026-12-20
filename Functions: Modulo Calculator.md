@@ -1,4 +1,6 @@
 # Functions in Python: Modulo Calculator
+# NAME : T.AASHIKA THAMANA
+# REGISTER NO : 26002168
 
 ## 🎯 Aim
 To write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
@@ -11,9 +13,20 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+```
+def result(a, b):
+    mod = a % b
+    print(mod)
 
-Add code Here
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+result(num1, num2)
+```
 
 ## Output
+Enter first number: 10
+Enter second number: 3
+1
 
 ## Result
+Thus, the Python program defining a function to calculate and display the modulo of two user-provided integers using the % operator was executed successfully, and the output was verified.
